@@ -1,21 +1,37 @@
 This page explains the role of each of the files involved with styling Supernerd. The following are all of such files:
 
 ./supernerd.widget/
+
 ├── css-loader.coffee
+
 ├── scripts
+
 │   ├── select-style
+
 ├── styles
+
 │   ├── applied.css
+
 │   ├── colors-wal.css -> ../../../../../../.cache/wal/colors.css
+
 │   ├── colors.css
+
 │   ├── common.css
+
 │   ├── flat.css
+
 │   ├── float.css
+
 │   ├── fontawesome.css
+
 │   ├── middle.css
+
 │   ├── mono.css
+
 │   ├── panel.css
+
 │   └── soft.css
+
 
 Theming involves two separate issues. 
 1. Styling: the shape, behaviour and positioning of the widgets
